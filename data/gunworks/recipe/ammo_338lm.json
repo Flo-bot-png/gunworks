@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "equipment",
+ "ingredients": [
+  "minecraft:copper_ingot",
+  "minecraft:copper_ingot",
+  "minecraft:copper_ingot",
+  "minecraft:gunpowder",
+  "minecraft:gunpowder"
+ ],
+ "result": {
+  "id": "gunworks:ammo_338lm",
+  "count": 4
+ }
+}

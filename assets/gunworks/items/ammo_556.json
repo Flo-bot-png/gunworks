@@ -1,0 +1,32 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:display_context",
+  "cases": [
+   {
+    "when": "gui",
+    "model": {
+     "type": "minecraft:select",
+     "property": "gunworks:view",
+     "cases": [
+      {
+       "when": "big",
+       "model": {
+        "type": "minecraft:model",
+        "model": "gunworks:item/ammo_556"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "gunworks:item/gui/ammo_556"
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "gunworks:item/ammo_556"
+  }
+ }
+}

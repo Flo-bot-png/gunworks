@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "equipment",
+ "ingredients": [
+  "minecraft:paper",
+  "minecraft:gunpowder",
+  "minecraft:iron_nugget",
+  "minecraft:iron_nugget"
+ ],
+ "result": {
+  "id": "gunworks:ammo_12ga",
+  "count": 6
+ }
+}

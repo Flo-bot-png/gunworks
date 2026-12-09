@@ -1,0 +1,67 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "gunworks:muzzle",
+  "cases": [
+   {
+    "when": "suppressor",
+    "model": {
+     "type": "minecraft:composite",
+     "models": [
+      {
+       "type": "minecraft:select",
+       "property": "gunworks:state",
+       "cases": [
+        {
+         "when": "nomag",
+         "model": {
+          "type": "minecraft:model",
+          "model": "gunworks:item/mp43_nomag_long"
+         }
+        }
+       ],
+       "fallback": {
+        "type": "minecraft:model",
+        "model": "gunworks:item/mp43_nomag_long"
+       }
+      },
+      {
+       "type": "minecraft:model",
+       "model": "gunworks:item/mp43_rear_long"
+      },
+      {
+       "type": "minecraft:model",
+       "model": "gunworks:item/mp43_suppressor_long"
+      }
+     ]
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:composite",
+   "models": [
+    {
+     "type": "minecraft:select",
+     "property": "gunworks:state",
+     "cases": [
+      {
+       "when": "nomag",
+       "model": {
+        "type": "minecraft:model",
+        "model": "gunworks:item/mp43_nomag"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "gunworks:item/mp43_nomag"
+     }
+    },
+    {
+     "type": "minecraft:model",
+     "model": "gunworks:item/mp43_rear"
+    }
+   ]
+  }
+ }
+}

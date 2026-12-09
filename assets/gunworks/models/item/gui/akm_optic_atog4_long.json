@@ -1,0 +1,1 @@
+{"textures": {"0": "gunworks:item/gui/akm_optic_atog4_long", "particle": "gunworks:item/gui/akm_optic_atog4_long"}, "gui_light": "front", "elements": [{"from": [0, 0, 8.4], "to": [16, 16, 8.41], "faces": {"south": {"uv": [0, 0, 16, 16], "texture": "#0"}}}], "display": {"gui": {"rotation": [0, 0, 0], "translation": [0, 0, 0], "scale": [1, 1, 1]}}}

@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "equipment",
+ "ingredients": [
+  "minecraft:copper_ingot",
+  "minecraft:redstone",
+  "minecraft:iron_nugget"
+ ],
+ "result": {
+  "id": "gunworks:battery_9v",
+  "count": 1
+ }
+}

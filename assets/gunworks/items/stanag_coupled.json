@@ -1,0 +1,113 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:display_context",
+  "cases": [
+   {
+    "when": "gui",
+    "model": {
+     "type": "minecraft:select",
+     "property": "gunworks:view",
+     "cases": [
+      {
+       "when": "big",
+       "model": {
+        "type": "minecraft:select",
+        "property": "gunworks:state",
+        "cases": [
+         {
+          "when": "loaded",
+          "model": {
+           "type": "minecraft:model",
+           "model": "gunworks:item/stanag_coupled_loaded"
+          }
+         },
+         {
+          "when": "front",
+          "model": {
+           "type": "minecraft:model",
+           "model": "gunworks:item/stanag_coupled_front"
+          }
+         },
+         {
+          "when": "back",
+          "model": {
+           "type": "minecraft:model",
+           "model": "gunworks:item/stanag_coupled_back"
+          }
+         }
+        ],
+        "fallback": {
+         "type": "minecraft:model",
+         "model": "gunworks:item/stanag_coupled"
+        }
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:select",
+      "property": "gunworks:state",
+      "cases": [
+       {
+        "when": "loaded",
+        "model": {
+         "type": "minecraft:model",
+         "model": "gunworks:item/gui/stanag_coupled_loaded"
+        }
+       },
+       {
+        "when": "front",
+        "model": {
+         "type": "minecraft:model",
+         "model": "gunworks:item/gui/stanag_coupled_front"
+        }
+       },
+       {
+        "when": "back",
+        "model": {
+         "type": "minecraft:model",
+         "model": "gunworks:item/gui/stanag_coupled_back"
+        }
+       }
+      ],
+      "fallback": {
+       "type": "minecraft:model",
+       "model": "gunworks:item/gui/stanag_coupled"
+      }
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:select",
+   "property": "gunworks:state",
+   "cases": [
+    {
+     "when": "loaded",
+     "model": {
+      "type": "minecraft:model",
+      "model": "gunworks:item/stanag_coupled_loaded"
+     }
+    },
+    {
+     "when": "front",
+     "model": {
+      "type": "minecraft:model",
+      "model": "gunworks:item/stanag_coupled_front"
+     }
+    },
+    {
+     "when": "back",
+     "model": {
+      "type": "minecraft:model",
+      "model": "gunworks:item/stanag_coupled_back"
+     }
+    }
+   ],
+   "fallback": {
+    "type": "minecraft:model",
+    "model": "gunworks:item/stanag_coupled"
+   }
+  }
+ }
+}

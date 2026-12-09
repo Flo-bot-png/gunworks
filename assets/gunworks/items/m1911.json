@@ -1,0 +1,33 @@
+{
+ "model": {
+  "type": "minecraft:composite",
+  "models": [
+   {
+    "type": "minecraft:select",
+    "property": "gunworks:state",
+    "cases": [
+     {
+      "when": "nomag",
+      "model": {
+       "type": "minecraft:model",
+       "model": "gunworks:item/m1911_nomag"
+      }
+     }
+    ],
+    "fallback": {
+     "type": "minecraft:composite",
+     "models": [
+      {
+       "type": "minecraft:model",
+       "model": "gunworks:item/m1911_nomag"
+      },
+      {
+       "type": "minecraft:model",
+       "model": "gunworks:item/m1911_m1911_mag_in"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

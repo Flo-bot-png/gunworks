@@ -1,0 +1,1823 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:display_context",
+  "cases": [
+   {
+    "when": "gui",
+    "model": {
+     "type": "minecraft:select",
+     "property": "gunworks:view",
+     "cases": [
+      {
+       "when": "big",
+       "model": {
+        "type": "minecraft:select",
+        "property": "gunworks:muzzle",
+        "cases": [
+         {
+          "when": "suppressor",
+          "model": {
+           "type": "minecraft:composite",
+           "models": [
+            {
+             "type": "minecraft:select",
+             "property": "gunworks:state",
+             "cases": [
+              {
+               "when": "nomag",
+               "model": {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_nomag_long"
+               }
+              },
+              {
+               "when": "pmag10",
+               "model": {
+                "type": "minecraft:composite",
+                "models": [
+                 {
+                  "type": "minecraft:model",
+                  "model": "gunworks:item/m4a1_nomag_long"
+                 },
+                 {
+                  "type": "minecraft:model",
+                  "model": "gunworks:item/m4a1_pmag_10_in_long"
+                 }
+                ]
+               }
+              },
+              {
+               "when": "pmag20",
+               "model": {
+                "type": "minecraft:composite",
+                "models": [
+                 {
+                  "type": "minecraft:model",
+                  "model": "gunworks:item/m4a1_nomag_long"
+                 },
+                 {
+                  "type": "minecraft:model",
+                  "model": "gunworks:item/m4a1_pmag_20_in_long"
+                 }
+                ]
+               }
+              },
+              {
+               "when": "pmag40",
+               "model": {
+                "type": "minecraft:composite",
+                "models": [
+                 {
+                  "type": "minecraft:model",
+                  "model": "gunworks:item/m4a1_nomag_long"
+                 },
+                 {
+                  "type": "minecraft:model",
+                  "model": "gunworks:item/m4a1_pmag_40_in_long"
+                 }
+                ]
+               }
+              },
+              {
+               "when": "pmag10g",
+               "model": {
+                "type": "minecraft:composite",
+                "models": [
+                 {
+                  "type": "minecraft:model",
+                  "model": "gunworks:item/m4a1_nomag_long"
+                 },
+                 {
+                  "type": "minecraft:model",
+                  "model": "gunworks:item/m4a1_pmag_10_green_in_long"
+                 }
+                ]
+               }
+              },
+              {
+               "when": "pmag20g",
+               "model": {
+                "type": "minecraft:composite",
+                "models": [
+                 {
+                  "type": "minecraft:model",
+                  "model": "gunworks:item/m4a1_nomag_long"
+                 },
+                 {
+                  "type": "minecraft:model",
+                  "model": "gunworks:item/m4a1_pmag_20_green_in_long"
+                 }
+                ]
+               }
+              },
+              {
+               "when": "pmag30g",
+               "model": {
+                "type": "minecraft:composite",
+                "models": [
+                 {
+                  "type": "minecraft:model",
+                  "model": "gunworks:item/m4a1_nomag_long"
+                 },
+                 {
+                  "type": "minecraft:model",
+                  "model": "gunworks:item/m4a1_pmag_30_green_in_long"
+                 }
+                ]
+               }
+              },
+              {
+               "when": "pmag40g",
+               "model": {
+                "type": "minecraft:composite",
+                "models": [
+                 {
+                  "type": "minecraft:model",
+                  "model": "gunworks:item/m4a1_nomag_long"
+                 },
+                 {
+                  "type": "minecraft:model",
+                  "model": "gunworks:item/m4a1_pmag_40_green_in_long"
+                 }
+                ]
+               }
+              },
+              {
+               "when": "stanag",
+               "model": {
+                "type": "minecraft:composite",
+                "models": [
+                 {
+                  "type": "minecraft:model",
+                  "model": "gunworks:item/m4a1_nomag_long"
+                 },
+                 {
+                  "type": "minecraft:model",
+                  "model": "gunworks:item/m4a1_stanag_mag_in_long"
+                 }
+                ]
+               }
+              },
+              {
+               "when": "coupled",
+               "model": {
+                "type": "minecraft:composite",
+                "models": [
+                 {
+                  "type": "minecraft:model",
+                  "model": "gunworks:item/m4a1_nomag_long"
+                 },
+                 {
+                  "type": "minecraft:model",
+                  "model": "gunworks:item/m4a1_stanag_coupled_in_long"
+                 }
+                ]
+               }
+              },
+              {
+               "when": "quad",
+               "model": {
+                "type": "minecraft:composite",
+                "models": [
+                 {
+                  "type": "minecraft:model",
+                  "model": "gunworks:item/m4a1_nomag_long"
+                 },
+                 {
+                  "type": "minecraft:model",
+                  "model": "gunworks:item/m4a1_quad_mag_in_long"
+                 }
+                ]
+               }
+              }
+             ],
+             "fallback": {
+              "type": "minecraft:composite",
+              "models": [
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_nomag_long"
+               },
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_m4a1_mag_in_long"
+               }
+              ]
+             }
+            },
+            {
+             "type": "minecraft:select",
+             "property": "gunworks:optic",
+             "cases": [
+              {
+               "when": "red_dot",
+               "model": {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_optic_long"
+               }
+              },
+              {
+               "when": "rvn",
+               "model": {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_optic_rvn_long"
+               }
+              },
+              {
+               "when": "combat",
+               "model": {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_optic_combat_long"
+               }
+              },
+              {
+               "when": "baraka",
+               "model": {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_optic_baraka_long"
+               }
+              },
+              {
+               "when": "atog4",
+               "model": {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_optic_atog4_long"
+               }
+              },
+              {
+               "when": "atog6",
+               "model": {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_optic_atog6_long"
+               }
+              },
+              {
+               "when": "marksman",
+               "model": {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_optic_marksman_long"
+               }
+              },
+              {
+               "when": "pvs4",
+               "model": {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_optic_pvs4_long"
+               }
+              },
+              {
+               "when": "pu",
+               "model": {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_optic_pu_long"
+               }
+              },
+              {
+               "when": "pso1",
+               "model": {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_optic_pso1_long"
+               }
+              },
+              {
+               "when": "starlight",
+               "model": {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_optic_starlight_long"
+               }
+              }
+             ],
+             "fallback": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/m4a1_rear_long"
+             }
+            },
+            {
+             "type": "minecraft:select",
+             "property": "gunworks:rail",
+             "cases": [
+              {
+               "when": "laser",
+               "model": {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_laser_long"
+               }
+              }
+             ],
+             "fallback": {
+              "type": "minecraft:empty"
+             }
+            },
+            {
+             "type": "minecraft:model",
+             "model": "gunworks:item/m4a1_suppressor_long"
+            }
+           ]
+          }
+         }
+        ],
+        "fallback": {
+         "type": "minecraft:composite",
+         "models": [
+          {
+           "type": "minecraft:select",
+           "property": "gunworks:state",
+           "cases": [
+            {
+             "when": "nomag",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/m4a1_nomag"
+             }
+            },
+            {
+             "when": "pmag10",
+             "model": {
+              "type": "minecraft:composite",
+              "models": [
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_nomag"
+               },
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_pmag_10_in"
+               }
+              ]
+             }
+            },
+            {
+             "when": "pmag20",
+             "model": {
+              "type": "minecraft:composite",
+              "models": [
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_nomag"
+               },
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_pmag_20_in"
+               }
+              ]
+             }
+            },
+            {
+             "when": "pmag40",
+             "model": {
+              "type": "minecraft:composite",
+              "models": [
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_nomag"
+               },
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_pmag_40_in"
+               }
+              ]
+             }
+            },
+            {
+             "when": "pmag10g",
+             "model": {
+              "type": "minecraft:composite",
+              "models": [
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_nomag"
+               },
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_pmag_10_green_in"
+               }
+              ]
+             }
+            },
+            {
+             "when": "pmag20g",
+             "model": {
+              "type": "minecraft:composite",
+              "models": [
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_nomag"
+               },
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_pmag_20_green_in"
+               }
+              ]
+             }
+            },
+            {
+             "when": "pmag30g",
+             "model": {
+              "type": "minecraft:composite",
+              "models": [
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_nomag"
+               },
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_pmag_30_green_in"
+               }
+              ]
+             }
+            },
+            {
+             "when": "pmag40g",
+             "model": {
+              "type": "minecraft:composite",
+              "models": [
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_nomag"
+               },
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_pmag_40_green_in"
+               }
+              ]
+             }
+            },
+            {
+             "when": "stanag",
+             "model": {
+              "type": "minecraft:composite",
+              "models": [
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_nomag"
+               },
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_stanag_mag_in"
+               }
+              ]
+             }
+            },
+            {
+             "when": "coupled",
+             "model": {
+              "type": "minecraft:composite",
+              "models": [
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_nomag"
+               },
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_stanag_coupled_in"
+               }
+              ]
+             }
+            },
+            {
+             "when": "quad",
+             "model": {
+              "type": "minecraft:composite",
+              "models": [
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_nomag"
+               },
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/m4a1_quad_mag_in"
+               }
+              ]
+             }
+            }
+           ],
+           "fallback": {
+            "type": "minecraft:composite",
+            "models": [
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/m4a1_nomag"
+             },
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/m4a1_m4a1_mag_in"
+             }
+            ]
+           }
+          },
+          {
+           "type": "minecraft:select",
+           "property": "gunworks:optic",
+           "cases": [
+            {
+             "when": "red_dot",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/m4a1_optic"
+             }
+            },
+            {
+             "when": "rvn",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/m4a1_optic_rvn"
+             }
+            },
+            {
+             "when": "combat",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/m4a1_optic_combat"
+             }
+            },
+            {
+             "when": "baraka",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/m4a1_optic_baraka"
+             }
+            },
+            {
+             "when": "atog4",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/m4a1_optic_atog4"
+             }
+            },
+            {
+             "when": "atog6",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/m4a1_optic_atog6"
+             }
+            },
+            {
+             "when": "marksman",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/m4a1_optic_marksman"
+             }
+            },
+            {
+             "when": "pvs4",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/m4a1_optic_pvs4"
+             }
+            },
+            {
+             "when": "pu",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/m4a1_optic_pu"
+             }
+            },
+            {
+             "when": "pso1",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/m4a1_optic_pso1"
+             }
+            },
+            {
+             "when": "starlight",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/m4a1_optic_starlight"
+             }
+            }
+           ],
+           "fallback": {
+            "type": "minecraft:model",
+            "model": "gunworks:item/m4a1_rear"
+           }
+          },
+          {
+           "type": "minecraft:select",
+           "property": "gunworks:rail",
+           "cases": [
+            {
+             "when": "laser",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/m4a1_laser"
+             }
+            }
+           ],
+           "fallback": {
+            "type": "minecraft:empty"
+           }
+          }
+         ]
+        }
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:select",
+      "property": "gunworks:muzzle",
+      "cases": [
+       {
+        "when": "suppressor",
+        "model": {
+         "type": "minecraft:composite",
+         "models": [
+          {
+           "type": "minecraft:select",
+           "property": "gunworks:state",
+           "cases": [
+            {
+             "when": "nomag",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_nomag_long"
+             }
+            },
+            {
+             "when": "pmag10",
+             "model": {
+              "type": "minecraft:composite",
+              "models": [
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/gui/m4a1_nomag_long"
+               },
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/gui/m4a1_pmag_10_in_long"
+               }
+              ]
+             }
+            },
+            {
+             "when": "pmag20",
+             "model": {
+              "type": "minecraft:composite",
+              "models": [
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/gui/m4a1_nomag_long"
+               },
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/gui/m4a1_pmag_20_in_long"
+               }
+              ]
+             }
+            },
+            {
+             "when": "pmag40",
+             "model": {
+              "type": "minecraft:composite",
+              "models": [
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/gui/m4a1_nomag_long"
+               },
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/gui/m4a1_pmag_40_in_long"
+               }
+              ]
+             }
+            },
+            {
+             "when": "pmag10g",
+             "model": {
+              "type": "minecraft:composite",
+              "models": [
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/gui/m4a1_nomag_long"
+               },
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/gui/m4a1_pmag_10_green_in_long"
+               }
+              ]
+             }
+            },
+            {
+             "when": "pmag20g",
+             "model": {
+              "type": "minecraft:composite",
+              "models": [
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/gui/m4a1_nomag_long"
+               },
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/gui/m4a1_pmag_20_green_in_long"
+               }
+              ]
+             }
+            },
+            {
+             "when": "pmag30g",
+             "model": {
+              "type": "minecraft:composite",
+              "models": [
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/gui/m4a1_nomag_long"
+               },
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/gui/m4a1_pmag_30_green_in_long"
+               }
+              ]
+             }
+            },
+            {
+             "when": "pmag40g",
+             "model": {
+              "type": "minecraft:composite",
+              "models": [
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/gui/m4a1_nomag_long"
+               },
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/gui/m4a1_pmag_40_green_in_long"
+               }
+              ]
+             }
+            },
+            {
+             "when": "stanag",
+             "model": {
+              "type": "minecraft:composite",
+              "models": [
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/gui/m4a1_nomag_long"
+               },
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/gui/m4a1_stanag_mag_in_long"
+               }
+              ]
+             }
+            },
+            {
+             "when": "coupled",
+             "model": {
+              "type": "minecraft:composite",
+              "models": [
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/gui/m4a1_nomag_long"
+               },
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/gui/m4a1_stanag_coupled_in_long"
+               }
+              ]
+             }
+            },
+            {
+             "when": "quad",
+             "model": {
+              "type": "minecraft:composite",
+              "models": [
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/gui/m4a1_nomag_long"
+               },
+               {
+                "type": "minecraft:model",
+                "model": "gunworks:item/gui/m4a1_quad_mag_in_long"
+               }
+              ]
+             }
+            }
+           ],
+           "fallback": {
+            "type": "minecraft:composite",
+            "models": [
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_nomag_long"
+             },
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_m4a1_mag_in_long"
+             }
+            ]
+           }
+          },
+          {
+           "type": "minecraft:select",
+           "property": "gunworks:optic",
+           "cases": [
+            {
+             "when": "red_dot",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_optic_long"
+             }
+            },
+            {
+             "when": "rvn",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_optic_rvn_long"
+             }
+            },
+            {
+             "when": "combat",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_optic_combat_long"
+             }
+            },
+            {
+             "when": "baraka",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_optic_baraka_long"
+             }
+            },
+            {
+             "when": "atog4",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_optic_atog4_long"
+             }
+            },
+            {
+             "when": "atog6",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_optic_atog6_long"
+             }
+            },
+            {
+             "when": "marksman",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_optic_marksman_long"
+             }
+            },
+            {
+             "when": "pvs4",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_optic_pvs4_long"
+             }
+            },
+            {
+             "when": "pu",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_optic_pu_long"
+             }
+            },
+            {
+             "when": "pso1",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_optic_pso1_long"
+             }
+            },
+            {
+             "when": "starlight",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_optic_starlight_long"
+             }
+            }
+           ],
+           "fallback": {
+            "type": "minecraft:model",
+            "model": "gunworks:item/gui/m4a1_rear_long"
+           }
+          },
+          {
+           "type": "minecraft:select",
+           "property": "gunworks:rail",
+           "cases": [
+            {
+             "when": "laser",
+             "model": {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_laser_long"
+             }
+            }
+           ],
+           "fallback": {
+            "type": "minecraft:empty"
+           }
+          },
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/gui/m4a1_suppressor_long"
+          }
+         ]
+        }
+       }
+      ],
+      "fallback": {
+       "type": "minecraft:composite",
+       "models": [
+        {
+         "type": "minecraft:select",
+         "property": "gunworks:state",
+         "cases": [
+          {
+           "when": "nomag",
+           "model": {
+            "type": "minecraft:model",
+            "model": "gunworks:item/gui/m4a1_nomag"
+           }
+          },
+          {
+           "when": "pmag10",
+           "model": {
+            "type": "minecraft:composite",
+            "models": [
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_nomag"
+             },
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_pmag_10_in"
+             }
+            ]
+           }
+          },
+          {
+           "when": "pmag20",
+           "model": {
+            "type": "minecraft:composite",
+            "models": [
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_nomag"
+             },
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_pmag_20_in"
+             }
+            ]
+           }
+          },
+          {
+           "when": "pmag40",
+           "model": {
+            "type": "minecraft:composite",
+            "models": [
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_nomag"
+             },
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_pmag_40_in"
+             }
+            ]
+           }
+          },
+          {
+           "when": "pmag10g",
+           "model": {
+            "type": "minecraft:composite",
+            "models": [
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_nomag"
+             },
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_pmag_10_green_in"
+             }
+            ]
+           }
+          },
+          {
+           "when": "pmag20g",
+           "model": {
+            "type": "minecraft:composite",
+            "models": [
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_nomag"
+             },
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_pmag_20_green_in"
+             }
+            ]
+           }
+          },
+          {
+           "when": "pmag30g",
+           "model": {
+            "type": "minecraft:composite",
+            "models": [
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_nomag"
+             },
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_pmag_30_green_in"
+             }
+            ]
+           }
+          },
+          {
+           "when": "pmag40g",
+           "model": {
+            "type": "minecraft:composite",
+            "models": [
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_nomag"
+             },
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_pmag_40_green_in"
+             }
+            ]
+           }
+          },
+          {
+           "when": "stanag",
+           "model": {
+            "type": "minecraft:composite",
+            "models": [
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_nomag"
+             },
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_stanag_mag_in"
+             }
+            ]
+           }
+          },
+          {
+           "when": "coupled",
+           "model": {
+            "type": "minecraft:composite",
+            "models": [
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_nomag"
+             },
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_stanag_coupled_in"
+             }
+            ]
+           }
+          },
+          {
+           "when": "quad",
+           "model": {
+            "type": "minecraft:composite",
+            "models": [
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_nomag"
+             },
+             {
+              "type": "minecraft:model",
+              "model": "gunworks:item/gui/m4a1_quad_mag_in"
+             }
+            ]
+           }
+          }
+         ],
+         "fallback": {
+          "type": "minecraft:composite",
+          "models": [
+           {
+            "type": "minecraft:model",
+            "model": "gunworks:item/gui/m4a1_nomag"
+           },
+           {
+            "type": "minecraft:model",
+            "model": "gunworks:item/gui/m4a1_m4a1_mag_in"
+           }
+          ]
+         }
+        },
+        {
+         "type": "minecraft:select",
+         "property": "gunworks:optic",
+         "cases": [
+          {
+           "when": "red_dot",
+           "model": {
+            "type": "minecraft:model",
+            "model": "gunworks:item/gui/m4a1_optic"
+           }
+          },
+          {
+           "when": "rvn",
+           "model": {
+            "type": "minecraft:model",
+            "model": "gunworks:item/gui/m4a1_optic_rvn"
+           }
+          },
+          {
+           "when": "combat",
+           "model": {
+            "type": "minecraft:model",
+            "model": "gunworks:item/gui/m4a1_optic_combat"
+           }
+          },
+          {
+           "when": "baraka",
+           "model": {
+            "type": "minecraft:model",
+            "model": "gunworks:item/gui/m4a1_optic_baraka"
+           }
+          },
+          {
+           "when": "atog4",
+           "model": {
+            "type": "minecraft:model",
+            "model": "gunworks:item/gui/m4a1_optic_atog4"
+           }
+          },
+          {
+           "when": "atog6",
+           "model": {
+            "type": "minecraft:model",
+            "model": "gunworks:item/gui/m4a1_optic_atog6"
+           }
+          },
+          {
+           "when": "marksman",
+           "model": {
+            "type": "minecraft:model",
+            "model": "gunworks:item/gui/m4a1_optic_marksman"
+           }
+          },
+          {
+           "when": "pvs4",
+           "model": {
+            "type": "minecraft:model",
+            "model": "gunworks:item/gui/m4a1_optic_pvs4"
+           }
+          },
+          {
+           "when": "pu",
+           "model": {
+            "type": "minecraft:model",
+            "model": "gunworks:item/gui/m4a1_optic_pu"
+           }
+          },
+          {
+           "when": "pso1",
+           "model": {
+            "type": "minecraft:model",
+            "model": "gunworks:item/gui/m4a1_optic_pso1"
+           }
+          },
+          {
+           "when": "starlight",
+           "model": {
+            "type": "minecraft:model",
+            "model": "gunworks:item/gui/m4a1_optic_starlight"
+           }
+          }
+         ],
+         "fallback": {
+          "type": "minecraft:model",
+          "model": "gunworks:item/gui/m4a1_rear"
+         }
+        },
+        {
+         "type": "minecraft:select",
+         "property": "gunworks:rail",
+         "cases": [
+          {
+           "when": "laser",
+           "model": {
+            "type": "minecraft:model",
+            "model": "gunworks:item/gui/m4a1_laser"
+           }
+          }
+         ],
+         "fallback": {
+          "type": "minecraft:empty"
+         }
+        }
+       ]
+      }
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:select",
+   "property": "gunworks:muzzle",
+   "cases": [
+    {
+     "when": "suppressor",
+     "model": {
+      "type": "minecraft:composite",
+      "models": [
+       {
+        "type": "minecraft:select",
+        "property": "gunworks:state",
+        "cases": [
+         {
+          "when": "nomag",
+          "model": {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_nomag_long"
+          }
+         },
+         {
+          "when": "pmag10",
+          "model": {
+           "type": "minecraft:composite",
+           "models": [
+            {
+             "type": "minecraft:model",
+             "model": "gunworks:item/m4a1_nomag_long"
+            },
+            {
+             "type": "minecraft:model",
+             "model": "gunworks:item/m4a1_pmag_10_in_long"
+            }
+           ]
+          }
+         },
+         {
+          "when": "pmag20",
+          "model": {
+           "type": "minecraft:composite",
+           "models": [
+            {
+             "type": "minecraft:model",
+             "model": "gunworks:item/m4a1_nomag_long"
+            },
+            {
+             "type": "minecraft:model",
+             "model": "gunworks:item/m4a1_pmag_20_in_long"
+            }
+           ]
+          }
+         },
+         {
+          "when": "pmag40",
+          "model": {
+           "type": "minecraft:composite",
+           "models": [
+            {
+             "type": "minecraft:model",
+             "model": "gunworks:item/m4a1_nomag_long"
+            },
+            {
+             "type": "minecraft:model",
+             "model": "gunworks:item/m4a1_pmag_40_in_long"
+            }
+           ]
+          }
+         },
+         {
+          "when": "pmag10g",
+          "model": {
+           "type": "minecraft:composite",
+           "models": [
+            {
+             "type": "minecraft:model",
+             "model": "gunworks:item/m4a1_nomag_long"
+            },
+            {
+             "type": "minecraft:model",
+             "model": "gunworks:item/m4a1_pmag_10_green_in_long"
+            }
+           ]
+          }
+         },
+         {
+          "when": "pmag20g",
+          "model": {
+           "type": "minecraft:composite",
+           "models": [
+            {
+             "type": "minecraft:model",
+             "model": "gunworks:item/m4a1_nomag_long"
+            },
+            {
+             "type": "minecraft:model",
+             "model": "gunworks:item/m4a1_pmag_20_green_in_long"
+            }
+           ]
+          }
+         },
+         {
+          "when": "pmag30g",
+          "model": {
+           "type": "minecraft:composite",
+           "models": [
+            {
+             "type": "minecraft:model",
+             "model": "gunworks:item/m4a1_nomag_long"
+            },
+            {
+             "type": "minecraft:model",
+             "model": "gunworks:item/m4a1_pmag_30_green_in_long"
+            }
+           ]
+          }
+         },
+         {
+          "when": "pmag40g",
+          "model": {
+           "type": "minecraft:composite",
+           "models": [
+            {
+             "type": "minecraft:model",
+             "model": "gunworks:item/m4a1_nomag_long"
+            },
+            {
+             "type": "minecraft:model",
+             "model": "gunworks:item/m4a1_pmag_40_green_in_long"
+            }
+           ]
+          }
+         },
+         {
+          "when": "stanag",
+          "model": {
+           "type": "minecraft:composite",
+           "models": [
+            {
+             "type": "minecraft:model",
+             "model": "gunworks:item/m4a1_nomag_long"
+            },
+            {
+             "type": "minecraft:model",
+             "model": "gunworks:item/m4a1_stanag_mag_in_long"
+            }
+           ]
+          }
+         },
+         {
+          "when": "coupled",
+          "model": {
+           "type": "minecraft:composite",
+           "models": [
+            {
+             "type": "minecraft:model",
+             "model": "gunworks:item/m4a1_nomag_long"
+            },
+            {
+             "type": "minecraft:model",
+             "model": "gunworks:item/m4a1_stanag_coupled_in_long"
+            }
+           ]
+          }
+         },
+         {
+          "when": "quad",
+          "model": {
+           "type": "minecraft:composite",
+           "models": [
+            {
+             "type": "minecraft:model",
+             "model": "gunworks:item/m4a1_nomag_long"
+            },
+            {
+             "type": "minecraft:model",
+             "model": "gunworks:item/m4a1_quad_mag_in_long"
+            }
+           ]
+          }
+         }
+        ],
+        "fallback": {
+         "type": "minecraft:composite",
+         "models": [
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_nomag_long"
+          },
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_m4a1_mag_in_long"
+          }
+         ]
+        }
+       },
+       {
+        "type": "minecraft:select",
+        "property": "gunworks:optic",
+        "cases": [
+         {
+          "when": "red_dot",
+          "model": {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_optic_long"
+          }
+         },
+         {
+          "when": "rvn",
+          "model": {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_optic_rvn_long"
+          }
+         },
+         {
+          "when": "combat",
+          "model": {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_optic_combat_long"
+          }
+         },
+         {
+          "when": "baraka",
+          "model": {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_optic_baraka_long"
+          }
+         },
+         {
+          "when": "atog4",
+          "model": {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_optic_atog4_long"
+          }
+         },
+         {
+          "when": "atog6",
+          "model": {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_optic_atog6_long"
+          }
+         },
+         {
+          "when": "marksman",
+          "model": {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_optic_marksman_long"
+          }
+         },
+         {
+          "when": "pvs4",
+          "model": {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_optic_pvs4_long"
+          }
+         },
+         {
+          "when": "pu",
+          "model": {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_optic_pu_long"
+          }
+         },
+         {
+          "when": "pso1",
+          "model": {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_optic_pso1_long"
+          }
+         },
+         {
+          "when": "starlight",
+          "model": {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_optic_starlight_long"
+          }
+         }
+        ],
+        "fallback": {
+         "type": "minecraft:model",
+         "model": "gunworks:item/m4a1_rear_long"
+        }
+       },
+       {
+        "type": "minecraft:select",
+        "property": "gunworks:rail",
+        "cases": [
+         {
+          "when": "laser",
+          "model": {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_laser_long"
+          }
+         }
+        ],
+        "fallback": {
+         "type": "minecraft:empty"
+        }
+       },
+       {
+        "type": "minecraft:model",
+        "model": "gunworks:item/m4a1_suppressor_long"
+       }
+      ]
+     }
+    }
+   ],
+   "fallback": {
+    "type": "minecraft:composite",
+    "models": [
+     {
+      "type": "minecraft:select",
+      "property": "gunworks:state",
+      "cases": [
+       {
+        "when": "nomag",
+        "model": {
+         "type": "minecraft:model",
+         "model": "gunworks:item/m4a1_nomag"
+        }
+       },
+       {
+        "when": "pmag10",
+        "model": {
+         "type": "minecraft:composite",
+         "models": [
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_nomag"
+          },
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_pmag_10_in"
+          }
+         ]
+        }
+       },
+       {
+        "when": "pmag20",
+        "model": {
+         "type": "minecraft:composite",
+         "models": [
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_nomag"
+          },
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_pmag_20_in"
+          }
+         ]
+        }
+       },
+       {
+        "when": "pmag40",
+        "model": {
+         "type": "minecraft:composite",
+         "models": [
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_nomag"
+          },
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_pmag_40_in"
+          }
+         ]
+        }
+       },
+       {
+        "when": "pmag10g",
+        "model": {
+         "type": "minecraft:composite",
+         "models": [
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_nomag"
+          },
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_pmag_10_green_in"
+          }
+         ]
+        }
+       },
+       {
+        "when": "pmag20g",
+        "model": {
+         "type": "minecraft:composite",
+         "models": [
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_nomag"
+          },
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_pmag_20_green_in"
+          }
+         ]
+        }
+       },
+       {
+        "when": "pmag30g",
+        "model": {
+         "type": "minecraft:composite",
+         "models": [
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_nomag"
+          },
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_pmag_30_green_in"
+          }
+         ]
+        }
+       },
+       {
+        "when": "pmag40g",
+        "model": {
+         "type": "minecraft:composite",
+         "models": [
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_nomag"
+          },
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_pmag_40_green_in"
+          }
+         ]
+        }
+       },
+       {
+        "when": "stanag",
+        "model": {
+         "type": "minecraft:composite",
+         "models": [
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_nomag"
+          },
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_stanag_mag_in"
+          }
+         ]
+        }
+       },
+       {
+        "when": "coupled",
+        "model": {
+         "type": "minecraft:composite",
+         "models": [
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_nomag"
+          },
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_stanag_coupled_in"
+          }
+         ]
+        }
+       },
+       {
+        "when": "quad",
+        "model": {
+         "type": "minecraft:composite",
+         "models": [
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_nomag"
+          },
+          {
+           "type": "minecraft:model",
+           "model": "gunworks:item/m4a1_quad_mag_in"
+          }
+         ]
+        }
+       }
+      ],
+      "fallback": {
+       "type": "minecraft:composite",
+       "models": [
+        {
+         "type": "minecraft:model",
+         "model": "gunworks:item/m4a1_nomag"
+        },
+        {
+         "type": "minecraft:model",
+         "model": "gunworks:item/m4a1_m4a1_mag_in"
+        }
+       ]
+      }
+     },
+     {
+      "type": "minecraft:select",
+      "property": "gunworks:optic",
+      "cases": [
+       {
+        "when": "red_dot",
+        "model": {
+         "type": "minecraft:model",
+         "model": "gunworks:item/m4a1_optic"
+        }
+       },
+       {
+        "when": "rvn",
+        "model": {
+         "type": "minecraft:model",
+         "model": "gunworks:item/m4a1_optic_rvn"
+        }
+       },
+       {
+        "when": "combat",
+        "model": {
+         "type": "minecraft:model",
+         "model": "gunworks:item/m4a1_optic_combat"
+        }
+       },
+       {
+        "when": "baraka",
+        "model": {
+         "type": "minecraft:model",
+         "model": "gunworks:item/m4a1_optic_baraka"
+        }
+       },
+       {
+        "when": "atog4",
+        "model": {
+         "type": "minecraft:model",
+         "model": "gunworks:item/m4a1_optic_atog4"
+        }
+       },
+       {
+        "when": "atog6",
+        "model": {
+         "type": "minecraft:model",
+         "model": "gunworks:item/m4a1_optic_atog6"
+        }
+       },
+       {
+        "when": "marksman",
+        "model": {
+         "type": "minecraft:model",
+         "model": "gunworks:item/m4a1_optic_marksman"
+        }
+       },
+       {
+        "when": "pvs4",
+        "model": {
+         "type": "minecraft:model",
+         "model": "gunworks:item/m4a1_optic_pvs4"
+        }
+       },
+       {
+        "when": "pu",
+        "model": {
+         "type": "minecraft:model",
+         "model": "gunworks:item/m4a1_optic_pu"
+        }
+       },
+       {
+        "when": "pso1",
+        "model": {
+         "type": "minecraft:model",
+         "model": "gunworks:item/m4a1_optic_pso1"
+        }
+       },
+       {
+        "when": "starlight",
+        "model": {
+         "type": "minecraft:model",
+         "model": "gunworks:item/m4a1_optic_starlight"
+        }
+       }
+      ],
+      "fallback": {
+       "type": "minecraft:model",
+       "model": "gunworks:item/m4a1_rear"
+      }
+     },
+     {
+      "type": "minecraft:select",
+      "property": "gunworks:rail",
+      "cases": [
+       {
+        "when": "laser",
+        "model": {
+         "type": "minecraft:model",
+         "model": "gunworks:item/m4a1_laser"
+        }
+       }
+      ],
+      "fallback": {
+       "type": "minecraft:empty"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

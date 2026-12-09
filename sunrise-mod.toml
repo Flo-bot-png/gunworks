@@ -1,0 +1,13 @@
+id = "gunworks"
+name = "Gunworks"
+version = "0.7.1"
+description = "Still in development: expect bugs and changes. Realistic guns done properly, 35 of them: pistols (Glock 19 and 17, SIG P320, Colt 1911, FNX-45, Desert Eagle, Colt Python), rifles (M4A1, M16A2, AKM, AK-74, AK-101, SCAR-L/H, FN FAL, AUG A1/A3, G36, M14, SKS, Dragunov SVD), bolt actions (Mosin-Nagant, Zastava M70, CZ 550, CZ 527, AWM .338, and the Barrett M82 .50), shotguns (Saiga-12K, Baikal MP-133 pump, MP-43 double), break-action rifles (Blaser BBF 95, Baikal MP-18) and SMGs (MP5K, UMP45, Beretta PM12). 3D models in both hands with working slides, bolts, pumps and breaking barrels, aiming down the sights, semi, burst (M16A2) and full auto, DayZ zeroing (Page Up/Down, 50 m steps), scopes with mouse-wheel zoom, real magazines and fixed magazines loaded round by round, buckshot, DayZ controls, a weapon panel in the inventory, attachments, ballistic bullets that drop and drift per caliber. Military gear as in DayZ: ballistic helmet, plate carriers, chest rig, belt, backpacks with pouches and holsters that add inventory room, and night vision (goggles and the Starlight scope) on 9V batteries. Guns, magazines and attachments are found in chests (pistols in villages, the strongest in End Cities); ammunition and batteries are crafted."
+authors = ["Galaxis_Boarder"]
+license = "MIT"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[native]
+game = "26.3"
+sunrise = "814d486a73389a36d02a4e5b1e04e43edd13a439"

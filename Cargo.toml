@@ -1,0 +1,11 @@
+[package]
+name = "mod-gunworks"
+version = "0.2.0"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+# The pinned SDK's API crate, fetched into .sunrise/sdk/ by any `cargo sunrise-mod` command.
+sunrise-mod-api = { path = ".sunrise/sdk/api/crates/sunrise-mod-api" }
+# Inflates the player's skin PNG for the first-person arms.
+miniz_oxide = { version = "0.9", default-features = false, features = ["with-alloc"] }

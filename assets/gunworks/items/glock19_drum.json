@@ -1,0 +1,71 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:display_context",
+  "cases": [
+   {
+    "when": "gui",
+    "model": {
+     "type": "minecraft:select",
+     "property": "gunworks:view",
+     "cases": [
+      {
+       "when": "big",
+       "model": {
+        "type": "minecraft:select",
+        "property": "gunworks:state",
+        "cases": [
+         {
+          "when": "loaded",
+          "model": {
+           "type": "minecraft:model",
+           "model": "gunworks:item/glock19_drum_loaded"
+          }
+         }
+        ],
+        "fallback": {
+         "type": "minecraft:model",
+         "model": "gunworks:item/glock19_drum"
+        }
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:select",
+      "property": "gunworks:state",
+      "cases": [
+       {
+        "when": "loaded",
+        "model": {
+         "type": "minecraft:model",
+         "model": "gunworks:item/gui/glock19_drum_loaded"
+        }
+       }
+      ],
+      "fallback": {
+       "type": "minecraft:model",
+       "model": "gunworks:item/gui/glock19_drum"
+      }
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:select",
+   "property": "gunworks:state",
+   "cases": [
+    {
+     "when": "loaded",
+     "model": {
+      "type": "minecraft:model",
+      "model": "gunworks:item/glock19_drum_loaded"
+     }
+    }
+   ],
+   "fallback": {
+    "type": "minecraft:model",
+    "model": "gunworks:item/glock19_drum"
+   }
+  }
+ }
+}

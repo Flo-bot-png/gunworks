@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "equipment",
+ "ingredients": [
+  "minecraft:copper_ingot",
+  "minecraft:gunpowder"
+ ],
+ "result": {
+  "id": "gunworks:ammo_9mm",
+  "count": 12
+ }
+}

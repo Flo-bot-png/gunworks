@@ -1,0 +1,32 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:display_context",
+  "cases": [
+   {
+    "when": "gui",
+    "model": {
+     "type": "minecraft:select",
+     "property": "gunworks:view",
+     "cases": [
+      {
+       "when": "big",
+       "model": {
+        "type": "minecraft:model",
+        "model": "gunworks:item/plate_carrier_pouches_black"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "gunworks:item/gui/plate_carrier_pouches_black"
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "gunworks:item/plate_carrier_pouches_black"
+  }
+ }
+}

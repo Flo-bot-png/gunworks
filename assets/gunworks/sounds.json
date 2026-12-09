@@ -1,0 +1,1989 @@
+{
+  "glock_shot": {
+    "sounds": [
+      {
+        "name": "gunworks:glock_shot_0"
+      },
+      {
+        "name": "gunworks:glock_shot_1"
+      },
+      {
+        "name": "gunworks:glock_shot_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.glock_shot"
+  },
+  "dry_fire": {
+    "sounds": [
+      {
+        "name": "gunworks:dry_fire"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.dry_fire"
+  },
+  "dry_fire_dead": {
+    "sounds": [
+      {
+        "name": "gunworks:dry_fire_dead"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.dry_fire"
+  },
+  "slide_lock": {
+    "sounds": [
+      {
+        "name": "gunworks:slide_lock"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.slide_lock"
+  },
+  "mag_out": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "slide_release": {
+    "sounds": [
+      {
+        "name": "gunworks:slide_release"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.slide_release"
+  },
+  "slide_back": {
+    "sounds": [
+      {
+        "name": "gunworks:slide_back"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.slide_back"
+  },
+  "round_in": {
+    "sounds": [
+      {
+        "name": "gunworks:round_in_0"
+      },
+      {
+        "name": "gunworks:round_in_1"
+      },
+      {
+        "name": "gunworks:round_in_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.round_in"
+  },
+  "round_out": {
+    "sounds": [
+      {
+        "name": "gunworks:round_out"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.round_out"
+  },
+  "casing": {
+    "sounds": [
+      {
+        "name": "gunworks:casing_0"
+      },
+      {
+        "name": "gunworks:casing_1"
+      },
+      {
+        "name": "gunworks:casing_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.casing"
+  },
+  "impact": {
+    "sounds": [
+      {
+        "name": "gunworks:impact_0"
+      },
+      {
+        "name": "gunworks:impact_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.impact"
+  },
+  "glock_shot_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:glock_shot_suppressed_0"
+      },
+      {
+        "name": "gunworks:glock_shot_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.glock_shot_suppressed"
+  },
+  "m4_shot": {
+    "sounds": [
+      {
+        "name": "gunworks:m4_shot_0"
+      },
+      {
+        "name": "gunworks:m4_shot_1"
+      },
+      {
+        "name": "gunworks:m4_shot_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.m4_shot"
+  },
+  "m4_shot_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:m4_shot_suppressed_0"
+      },
+      {
+        "name": "gunworks:m4_shot_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.m4_shot_suppressed"
+  },
+  "break_open": {
+    "sounds": [
+      {
+        "name": "gunworks:break_open"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.break_open"
+  },
+  "break_close": {
+    "sounds": [
+      {
+        "name": "gunworks:break_close"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.break_close"
+  },
+  "cylinder_open": {
+    "sounds": [
+      {
+        "name": "gunworks:cylinder_open"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.cylinder_open"
+  },
+  "cylinder_close": {
+    "sounds": [
+      {
+        "name": "gunworks:cylinder_close"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.cylinder_close"
+  },
+  "shot_glock19": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_glock19_0"
+      },
+      {
+        "name": "gunworks:shot_glock19_1"
+      },
+      {
+        "name": "gunworks:shot_glock19_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_glock19_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_glock19_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_glock19_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_glock19_desert": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_glock19_desert_0"
+      },
+      {
+        "name": "gunworks:shot_glock19_desert_1"
+      },
+      {
+        "name": "gunworks:shot_glock19_desert_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_glock19_desert_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_glock19_desert_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_glock19_desert_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_glock17": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_glock17_0"
+      },
+      {
+        "name": "gunworks:shot_glock17_1"
+      },
+      {
+        "name": "gunworks:shot_glock17_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_glock17_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_glock17_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_glock17_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_p320": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_p320_0"
+      },
+      {
+        "name": "gunworks:shot_p320_1"
+      },
+      {
+        "name": "gunworks:shot_p320_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_p320_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_p320_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_p320_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_m1911": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_m1911_0"
+      },
+      {
+        "name": "gunworks:shot_m1911_1"
+      },
+      {
+        "name": "gunworks:shot_m1911_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_m1911_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_m1911_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_m1911_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_fnx45": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_fnx45_0"
+      },
+      {
+        "name": "gunworks:shot_fnx45_1"
+      },
+      {
+        "name": "gunworks:shot_fnx45_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_fnx45_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_fnx45_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_fnx45_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_python": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_python_0"
+      },
+      {
+        "name": "gunworks:shot_python_1"
+      },
+      {
+        "name": "gunworks:shot_python_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_python_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_python_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_python_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_deagle": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_deagle_0"
+      },
+      {
+        "name": "gunworks:shot_deagle_1"
+      },
+      {
+        "name": "gunworks:shot_deagle_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_deagle_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_deagle_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_deagle_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_m4a1": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_m4a1_0"
+      },
+      {
+        "name": "gunworks:shot_m4a1_1"
+      },
+      {
+        "name": "gunworks:shot_m4a1_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_m4a1_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_m4a1_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_m4a1_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_m16a2": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_m16a2_0"
+      },
+      {
+        "name": "gunworks:shot_m16a2_1"
+      },
+      {
+        "name": "gunworks:shot_m16a2_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_m16a2_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_m16a2_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_m16a2_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_ak101": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_ak101_0"
+      },
+      {
+        "name": "gunworks:shot_ak101_1"
+      },
+      {
+        "name": "gunworks:shot_ak101_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_ak101_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_ak101_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_ak101_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_ak74": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_ak74_0"
+      },
+      {
+        "name": "gunworks:shot_ak74_1"
+      },
+      {
+        "name": "gunworks:shot_ak74_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_ak74_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_ak74_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_ak74_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_akm": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_akm_0"
+      },
+      {
+        "name": "gunworks:shot_akm_1"
+      },
+      {
+        "name": "gunworks:shot_akm_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_akm_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_akm_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_akm_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_saiga12k": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_saiga12k_0"
+      },
+      {
+        "name": "gunworks:shot_saiga12k_1"
+      },
+      {
+        "name": "gunworks:shot_saiga12k_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_saiga12k_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_saiga12k_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_saiga12k_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_aug_a1": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_aug_a1_0"
+      },
+      {
+        "name": "gunworks:shot_aug_a1_1"
+      },
+      {
+        "name": "gunworks:shot_aug_a1_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_aug_a1_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_aug_a1_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_aug_a1_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_aug_a3": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_aug_a3_0"
+      },
+      {
+        "name": "gunworks:shot_aug_a3_1"
+      },
+      {
+        "name": "gunworks:shot_aug_a3_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_aug_a3_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_aug_a3_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_aug_a3_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_scar_l": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_scar_l_0"
+      },
+      {
+        "name": "gunworks:shot_scar_l_1"
+      },
+      {
+        "name": "gunworks:shot_scar_l_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_scar_l_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_scar_l_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_scar_l_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_scar_h": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_scar_h_0"
+      },
+      {
+        "name": "gunworks:shot_scar_h_1"
+      },
+      {
+        "name": "gunworks:shot_scar_h_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_scar_h_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_scar_h_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_scar_h_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_g36": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_g36_0"
+      },
+      {
+        "name": "gunworks:shot_g36_1"
+      },
+      {
+        "name": "gunworks:shot_g36_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_g36_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_g36_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_g36_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_fal": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_fal_0"
+      },
+      {
+        "name": "gunworks:shot_fal_1"
+      },
+      {
+        "name": "gunworks:shot_fal_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_fal_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_fal_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_fal_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_m14": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_m14_0"
+      },
+      {
+        "name": "gunworks:shot_m14_1"
+      },
+      {
+        "name": "gunworks:shot_m14_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_m14_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_m14_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_m14_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_sks": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_sks_0"
+      },
+      {
+        "name": "gunworks:shot_sks_1"
+      },
+      {
+        "name": "gunworks:shot_sks_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_sks_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_sks_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_sks_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_svd": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_svd_0"
+      },
+      {
+        "name": "gunworks:shot_svd_1"
+      },
+      {
+        "name": "gunworks:shot_svd_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_svd_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_svd_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_svd_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_m82": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_m82_0"
+      },
+      {
+        "name": "gunworks:shot_m82_1"
+      },
+      {
+        "name": "gunworks:shot_m82_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_m82_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_m82_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_m82_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_mp5k": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_mp5k_0"
+      },
+      {
+        "name": "gunworks:shot_mp5k_1"
+      },
+      {
+        "name": "gunworks:shot_mp5k_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_mp5k_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_mp5k_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_mp5k_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_ump45": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_ump45_0"
+      },
+      {
+        "name": "gunworks:shot_ump45_1"
+      },
+      {
+        "name": "gunworks:shot_ump45_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_ump45_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_ump45_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_ump45_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_pm12": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_pm12_0"
+      },
+      {
+        "name": "gunworks:shot_pm12_1"
+      },
+      {
+        "name": "gunworks:shot_pm12_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_pm12_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_pm12_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_pm12_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_mosin": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_mosin_0"
+      },
+      {
+        "name": "gunworks:shot_mosin_1"
+      },
+      {
+        "name": "gunworks:shot_mosin_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_mosin_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_mosin_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_mosin_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_cz527": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_cz527_0"
+      },
+      {
+        "name": "gunworks:shot_cz527_1"
+      },
+      {
+        "name": "gunworks:shot_cz527_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_cz527_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_cz527_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_cz527_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_cz550": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_cz550_0"
+      },
+      {
+        "name": "gunworks:shot_cz550_1"
+      },
+      {
+        "name": "gunworks:shot_cz550_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_cz550_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_cz550_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_cz550_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_m70": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_m70_0"
+      },
+      {
+        "name": "gunworks:shot_m70_1"
+      },
+      {
+        "name": "gunworks:shot_m70_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_m70_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_m70_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_m70_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_awm": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_awm_0"
+      },
+      {
+        "name": "gunworks:shot_awm_1"
+      },
+      {
+        "name": "gunworks:shot_awm_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_awm_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_awm_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_awm_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_mp133": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_mp133_0"
+      },
+      {
+        "name": "gunworks:shot_mp133_1"
+      },
+      {
+        "name": "gunworks:shot_mp133_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_mp133_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_mp133_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_mp133_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_mp43": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_mp43_0"
+      },
+      {
+        "name": "gunworks:shot_mp43_1"
+      },
+      {
+        "name": "gunworks:shot_mp43_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_mp43_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_mp43_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_mp43_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_mp18": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_mp18_0"
+      },
+      {
+        "name": "gunworks:shot_mp18_1"
+      },
+      {
+        "name": "gunworks:shot_mp18_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_mp18_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_mp18_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_mp18_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "shot_bbf95": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_bbf95_0"
+      },
+      {
+        "name": "gunworks:shot_bbf95_1"
+      },
+      {
+        "name": "gunworks:shot_bbf95_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot"
+  },
+  "shot_bbf95_suppressed": {
+    "sounds": [
+      {
+        "name": "gunworks:shot_bbf95_suppressed_0"
+      },
+      {
+        "name": "gunworks:shot_bbf95_suppressed_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shot_suppressed"
+  },
+  "mag_out_glock": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_glock"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_glock": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_glock"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_glock": {
+    "sounds": [
+      {
+        "name": "gunworks:back_glock"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_glock": {
+    "sounds": [
+      {
+        "name": "gunworks:home_glock"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_p320": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_p320"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_p320": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_p320"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_p320": {
+    "sounds": [
+      {
+        "name": "gunworks:back_p320"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_p320": {
+    "sounds": [
+      {
+        "name": "gunworks:home_p320"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_fnx": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_fnx"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_fnx": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_fnx"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_fnx": {
+    "sounds": [
+      {
+        "name": "gunworks:back_fnx"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_fnx": {
+    "sounds": [
+      {
+        "name": "gunworks:home_fnx"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_m1911": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_m1911"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_m1911": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_m1911"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_m1911": {
+    "sounds": [
+      {
+        "name": "gunworks:back_m1911"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_m1911": {
+    "sounds": [
+      {
+        "name": "gunworks:home_m1911"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_deagle": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_deagle"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_deagle": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_deagle"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_deagle": {
+    "sounds": [
+      {
+        "name": "gunworks:back_deagle"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_deagle": {
+    "sounds": [
+      {
+        "name": "gunworks:home_deagle"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_revolver": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_revolver"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_revolver": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_revolver"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_revolver": {
+    "sounds": [
+      {
+        "name": "gunworks:back_revolver"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_revolver": {
+    "sounds": [
+      {
+        "name": "gunworks:home_revolver"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_ar": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_ar"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_ar": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_ar"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_ar": {
+    "sounds": [
+      {
+        "name": "gunworks:back_ar"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_ar": {
+    "sounds": [
+      {
+        "name": "gunworks:home_ar"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_ak": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_ak"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_ak": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_ak"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_ak": {
+    "sounds": [
+      {
+        "name": "gunworks:back_ak"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_ak": {
+    "sounds": [
+      {
+        "name": "gunworks:home_ak"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_saiga": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_saiga"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_saiga": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_saiga"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_saiga": {
+    "sounds": [
+      {
+        "name": "gunworks:back_saiga"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_saiga": {
+    "sounds": [
+      {
+        "name": "gunworks:home_saiga"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_aug": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_aug"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_aug": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_aug"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_aug": {
+    "sounds": [
+      {
+        "name": "gunworks:back_aug"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_aug": {
+    "sounds": [
+      {
+        "name": "gunworks:home_aug"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_scar": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_scar"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_scar": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_scar"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_scar": {
+    "sounds": [
+      {
+        "name": "gunworks:back_scar"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_scar": {
+    "sounds": [
+      {
+        "name": "gunworks:home_scar"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_g36": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_g36"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_g36": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_g36"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_g36": {
+    "sounds": [
+      {
+        "name": "gunworks:back_g36"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_g36": {
+    "sounds": [
+      {
+        "name": "gunworks:home_g36"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_fal": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_fal"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_fal": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_fal"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_fal": {
+    "sounds": [
+      {
+        "name": "gunworks:back_fal"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_fal": {
+    "sounds": [
+      {
+        "name": "gunworks:home_fal"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_m14": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_m14"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_m14": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_m14"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_m14": {
+    "sounds": [
+      {
+        "name": "gunworks:back_m14"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_m14": {
+    "sounds": [
+      {
+        "name": "gunworks:home_m14"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_sks": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_sks"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_sks": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_sks"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_sks": {
+    "sounds": [
+      {
+        "name": "gunworks:back_sks"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_sks": {
+    "sounds": [
+      {
+        "name": "gunworks:home_sks"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_svd": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_svd"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_svd": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_svd"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_svd": {
+    "sounds": [
+      {
+        "name": "gunworks:back_svd"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_svd": {
+    "sounds": [
+      {
+        "name": "gunworks:home_svd"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_m82": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_m82"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_m82": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_m82"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_m82": {
+    "sounds": [
+      {
+        "name": "gunworks:back_m82"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_m82": {
+    "sounds": [
+      {
+        "name": "gunworks:home_m82"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_hk": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_hk"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_hk": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_hk"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_hk": {
+    "sounds": [
+      {
+        "name": "gunworks:back_hk"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_hk": {
+    "sounds": [
+      {
+        "name": "gunworks:home_hk"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_ump": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_ump"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_ump": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_ump"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_ump": {
+    "sounds": [
+      {
+        "name": "gunworks:back_ump"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_ump": {
+    "sounds": [
+      {
+        "name": "gunworks:home_ump"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_pm12": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_pm12"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_pm12": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_pm12"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_pm12": {
+    "sounds": [
+      {
+        "name": "gunworks:back_pm12"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_pm12": {
+    "sounds": [
+      {
+        "name": "gunworks:home_pm12"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_mosin": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_mosin"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_mosin": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_mosin"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_mosin": {
+    "sounds": [
+      {
+        "name": "gunworks:back_mosin"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_mosin": {
+    "sounds": [
+      {
+        "name": "gunworks:home_mosin"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_cz": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_cz"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_cz": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_cz"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_cz": {
+    "sounds": [
+      {
+        "name": "gunworks:back_cz"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_cz": {
+    "sounds": [
+      {
+        "name": "gunworks:home_cz"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_m70": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_m70"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_m70": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_m70"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_m70": {
+    "sounds": [
+      {
+        "name": "gunworks:back_m70"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_m70": {
+    "sounds": [
+      {
+        "name": "gunworks:home_m70"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_awm": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_awm"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_awm": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_awm"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_awm": {
+    "sounds": [
+      {
+        "name": "gunworks:back_awm"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_awm": {
+    "sounds": [
+      {
+        "name": "gunworks:home_awm"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_pump": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_pump"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_pump": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_pump"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_pump": {
+    "sounds": [
+      {
+        "name": "gunworks:back_pump"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_pump": {
+    "sounds": [
+      {
+        "name": "gunworks:home_pump"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "mag_out_break": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_out_break"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_out"
+  },
+  "mag_in_break": {
+    "sounds": [
+      {
+        "name": "gunworks:mag_in_break"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.mag_in"
+  },
+  "back_break": {
+    "sounds": [
+      {
+        "name": "gunworks:back_break"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.back"
+  },
+  "home_break": {
+    "sounds": [
+      {
+        "name": "gunworks:home_break"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.home"
+  },
+  "rifle_round_in": {
+    "sounds": [
+      {
+        "name": "gunworks:rifle_round_in_0"
+      },
+      {
+        "name": "gunworks:rifle_round_in_1"
+      },
+      {
+        "name": "gunworks:rifle_round_in_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.rifle_round_in"
+  },
+  "shell_in": {
+    "sounds": [
+      {
+        "name": "gunworks:shell_in_0"
+      },
+      {
+        "name": "gunworks:shell_in_1"
+      },
+      {
+        "name": "gunworks:shell_in_2"
+      },
+      {
+        "name": "gunworks:shell_in_3"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.shell_in"
+  },
+  "cylinder_round_in": {
+    "sounds": [
+      {
+        "name": "gunworks:cylinder_round_in_0"
+      },
+      {
+        "name": "gunworks:cylinder_round_in_1"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.cylinder_round_in"
+  },
+  "stripper_round_in": {
+    "sounds": [
+      {
+        "name": "gunworks:stripper_round_in_0"
+      },
+      {
+        "name": "gunworks:stripper_round_in_1"
+      },
+      {
+        "name": "gunworks:stripper_round_in_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.stripper_round_in"
+  },
+  "chamber_round_in": {
+    "sounds": [
+      {
+        "name": "gunworks:chamber_round_in_0"
+      },
+      {
+        "name": "gunworks:chamber_round_in_1"
+      },
+      {
+        "name": "gunworks:chamber_round_in_2"
+      }
+    ],
+    "subtitle": "subtitles.gunworks.chamber_round_in"
+  }
+}

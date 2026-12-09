@@ -1,0 +1,32 @@
+{
+ "model": {
+  "type": "minecraft:select",
+  "property": "minecraft:display_context",
+  "cases": [
+   {
+    "when": "gui",
+    "model": {
+     "type": "minecraft:select",
+     "property": "gunworks:view",
+     "cases": [
+      {
+       "when": "big",
+       "model": {
+        "type": "minecraft:model",
+        "model": "gunworks:item/starlight_optic"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "gunworks:item/gui/starlight_optic"
+     }
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "gunworks:item/starlight_optic"
+  }
+ }
+}
